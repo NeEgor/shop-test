@@ -1,3 +1,4 @@
+// Это продукт
 class Product {
     constructor(name, price) {
         if (price < 0) {
@@ -19,7 +20,7 @@ try {
     console.error(`Ошибка: ${e.message}!`);
 }
 
-
+// Это корзина
 class Cart {
     constructor() {
         
